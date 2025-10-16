@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VTT (Viswam Tech Trends - Train Test Transform) </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Main Layout -->
+    <div class="layout">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon">
+                        
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h2>VTT</h2>
+                        <span>Train Test Transform</span>
+                    </div>
+                </div>
+                <div class="user-info">
+                    <div class="user-avatar">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMjAiIGZpbGw9InVybCgjZ3JhZGllbnQpIi8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRpZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KPHN0b3Agb2Zmc2V0PSIwJSIgc3R5bGU9InN0b3AtY29sb3I6IzNiODJmNjtzdG9wLW9wYWNpdHk6MSIgLz4KPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMTBiOTgxO3N0b3Atb3BhY2l0eToxIiAvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+Cjx0ZXh0IHg9IjIwIiB5PSIyNSIgZm9udC1mYW1pbHk9IkludGVyIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+REs8L3RleHQ+Cjwvc3ZnPg==" alt="Avatar">
+                    </div>
+                    <div class="user-details">
+                        <div class="user-name">Dheeraj K</div>
+                        <div class="user-role">Admin</div>
+                    </div>
+                </div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item active" data-section="dashboard">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>Dashboard</span>
+                </li>
+                <li class="nav-item" data-section="coding">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>Coding Practice</span>
+                </li>
+                <li class="nav-item" data-section="quiz">
+                    <i class="fas fa-brain"></i>
+                    <span>Quiz & Learning</span>
+                </li>
+                <li class="nav-item" data-section="projects">
+                    <i class="fas fa-folder-open"></i>
+                    <span>Projects</span>
+                </li>
+                <li class="nav-item" data-section="jobs">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Jobs & Internships</span>
+                </li>
+                <li class="nav-item" data-section="forum">
+                    <i class="fas fa-comments"></i>
+                    <span>Community Forum</span>
+                </li>
+                <li class="nav-item" data-section="profile">
+                    <i class="fas fa-user-circle"></i>
+                    <span>My Profile</span>
+                </li>
+                <li class="nav-item" data-section="admin">
+                    <i class="fas fa-cog"></i>
+                    <span>Admin Panel</span>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="content-section active">
+                <div class="section-header">
+                    <div class="header-content">
+                        <h1 class="gradient-text">Welcome to VTT(Viswam Tech Trends - Train Test Transform)</h1>
+                        <p>Your comprehensive platform for coding excellence, learning, and innovation</p>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-primary" onclick="showSection('coding')">
+                            <i class="fas fa-code"></i> Start Coding
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card gradient-bg-1">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="problemsSolvedStat">52</div>
+                            <div class="stat-label">Problems Solved</div>
+                        </div>
+                        <div class="stat-trend">+5 this week</div>
+                    </div>
+                    
+                    <div class="stat-card gradient-bg-2">
+                        <div class="stat-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="pointsStat">1580</div>
+                            <div class="stat-label">Total Points</div>
+                        </div>
+                        <div class="stat-trend">+120 this week</div>
+                    </div>
+                    
+                    <div class="stat-card gradient-bg-3">
+                        <div class="stat-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="badgesStat">3</div>
+                            <div class="stat-label">Badges Earned</div>
+                        </div>
+                        <div class="stat-trend">New badge!</div>
+                    </div>
+                    
+                    <div class="stat-card gradient-bg-4">
+                        <div class="stat-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="rankStat">#1</div>
+                            <div class="stat-label">Current Rank</div>
+                        </div>
+                        <div class="stat-trend">Top performer</div>
+                    </div>
+                </div>
+
+                <div class="dashboard-content">
+                    <div class="dashboard-card activity-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-clock"></i> Recent Activity</h3>
+                            <button class="btn-link">View All</button>
+                        </div>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon success">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p><strong>Solved "Binary Search" problem</strong></p>
+                                    <span class="activity-time">2 hours ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon primary">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p><strong>Completed DSA Quiz with 92%</strong></p>
+                                    <span class="activity-time">1 day ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon warning">
+                                    <i class="fas fa-medal"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p><strong>Earned "Quiz Master" badge</strong></p>
+                                    <span class="activity-time">2 days ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="dashboard-card leaderboard-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-crown"></i> Top Performers</h3>
+                            <button class="btn-link">View Full</button>
+                        </div>
+                        <div id="leaderboardList" class="leaderboard"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Coding Practice Section -->
+            <section id="coding" class="content-section">
+                <div class="section-header">
+                    <div class="header-content">
+                        <h1><i class="fas fa-laptop-code"></i> Coding Practice</h1>
+                        <p>Master algorithms and data structures with hands-on practice</p>
+                    </div>
+                    <div class="header-stats">
+                        <div class="stat-chip">
+                            <i class="fas fa-fire"></i>
+                            <span>15 Problems</span>
+                        </div>
+                        <div class="stat-chip">
+                            <i class="fas fa-users"></i>
+                            <span>256 Students</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="filters-container">
+                    <div class="filter-group">
+                        <label>Difficulty</label>
+                        <select id="difficultyFilter" class="filter-select">
+                            <option value="">All Levels</option>
+                            <option value="Easy">Easy</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Hard">Hard</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Category</label>
+                        <select id="categoryFilter" class="filter-select">
+                            <option value="">All Categories</option>
+                            <option value="Arrays">Arrays</option>
+                            <option value="Strings">Strings</option>
+                            <option value="Sorting">Sorting</option>
+                            <option value="Graphs">Graphs</option>
+                            <option value="Trees">Trees</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Search problems..." id="problemSearch">
+                        </div>
+                    </div>
+                </div>
+
+                <div id="problemsList" class="problems-grid"></div>
+            </section>
+
+            <!-- Quiz Section -->
+            <section id="quiz" class="content-section">
+                <div class="section-header">
+                    <div class="header-content">
+                        <h1><i class="fas fa-brain"></i> Quiz & Learning</h1>
+                        <p>Test your knowledge and strengthen your concepts</p>
+                    </div>
+                </div>
+                
+                <div class="quiz-subjects">
+                    <div class="subject-card" onclick="startQuiz('CN')">
+                        <div class="subject-icon cn">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <div class="subject-content">
+                            <h3>Computer Networks</h3>
+                            <p>Protocols, OSI model, and networking concepts</p>
+                            <div class="subject-stats">
+                                <span><i class="fas fa-question-circle"></i> 5 Questions</span>
+                                <span><i class="fas fa-trophy"></i> Best: 85%</span>
+                            </div>
+                        </div>
+                        <div class="subject-action">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="subject-card" onclick="startQuiz('DSA')">
+                        <div class="subject-icon dsa">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <div class="subject-content">
+                            <h3>Data Structures & Algorithms</h3>
+                            <p>Arrays, trees, graphs, and algorithm analysis</p>
+                            <div class="subject-stats">
+                                <span><i class="fas fa-question-circle"></i> 5 Questions</span>
+                                <span><i class="fas fa-trophy"></i> Best: 92%</span>
+                            </div>
+                        </div>
+                        <div class="subject-action">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="subject-card" onclick="startQuiz('OS')">
+                        <div class="subject-icon os">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <div class="subject-content">
+                            <h3>Operating Systems</h3>
+                            <p>Process management, memory, and file systems</p>
+                            <div class="subject-stats">
+                                <span><i class="fas fa-question-circle"></i> 5 Questions</span>
+                                <span><i class="fas fa-trophy"></i> Best: 78%</span>
+                            </div>
+                        </div>
+                        <div class="subject-action">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="subject-card" onclick="startQuiz('DBMS')">
+                        <div class="subject-icon dbms">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="subject-content">
+                            <h3>Database Management</h3>
+                            <p>SQL, normalization, and database design</p>
+                            <div class="subject-stats">
+                                <span><i class="fas fa-question-circle"></i> 5 Questions</span>
+                                <span><i class="fas fa-trophy"></i> Best: 88%</span>
+                            </div>
+                        </div>
+                        <div class="subject-action">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="content-section">
+                <div class="section-header">
+                    <div class="header-content">
+                        <h1><i class="fas fa-folder-open"></i> Projects</h1>
+                        <p>Collaborate, build, and showcase your development projects</p>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-primary" onclick="openProjectAddModal()">
+                            <i class="fas fa-plus"></i> New Project
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="projects-stats">
+                    <div class="project-stat">
+                        <div class="stat-number" id="totalProjects">0</div>
+                        <div class="stat-label">Total Projects</div>
+                    </div>
+                    <div class="project-stat">
+                        <div class="stat-number" id="myProjects">0</div>
+                        <div class="stat-label">My Projects</div>
+                    </div>
+                    <div class="project-stat">
+                        <div class="stat-number" id="starredProjects">0</div>
+                        <div class="stat-label">Stars Given</div>
+                    </div>
+                </div>
+
+                <div id="projectsList" class="projects-grid"></div>
+            </section>
+
+            <!-- Jobs Section -->
+            <section id="jobs" class="content-section">
+                <div class="section-header">
+                    <div class="header-content">
+                        <h1><i class="fas fa-briefcase"></i> Jobs & Internships</h1>
+                        <p>Discover amazing career opportunities and internships</p>
+                    </div>
+                </div>
+                
+                <div class="filters-container">
+                    <div class="filter-group">
+                        <label>Type</label>
+                        <select id="jobTypeFilter" class="filter-select">
+                            <option value="">All Types</option>
+                            <option value="Internship">Internships</option>
+                            <option value="Full-time">Full-time</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" id="jobSearchInput" placeholder="Search jobs...">
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="jobsList" class="jobs-grid"></div>
+            </section>
+
+            <!-- Forum Section -->
+            <section id="forum" class="content-section">
+                <div class="section-header">
+                    <div class="header-content">
+                        <h1><i class="fas fa-comments"></i> Community Forum</h1>
+                        <p>Connect, discuss, and learn from fellow developers</p>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn-primary" onclick="createNewPost()">
+                            <i class="fas fa-plus"></i> New Post
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="forum-controls">
+                    <div class="category-tabs">
+                        <div class="category-tab active" data-category="all">All Posts</div>
+                        <div class="category-tab" data-category="Coding Help">Coding Help</div>
+                        <div class="category-tab" data-category="Announcements">Announcements</div>
+                        <div class="category-tab" data-category="Learning Resources">Resources</div>
+                        <div class="category-tab" data-category="General">General</div>
+                    </div>
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="forumSearchInput" placeholder="Search discussions...">
+                    </div>
+                </div>
+                
+                <div id="forumPosts" class="forum-posts"></div>
+            </section>
+
+            <!-- Profile Section -->
+            <section id="profile" class="content-section">
+                <div class="section-header">
+                    <div class="header-content">
+                        <h1><i class="fas fa-user-circle"></i> My Profile</h1>
+                        <p>Track your progress and showcase your achievements</p>
+                    </div>
+                </div>
+                
+                <div class="profile-content">
+                    <div class="profile-header">
+                        <div class="profile-avatar-large">
+                            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjUwIiBmaWxsPSJ1cmwoI2dyYWRpZW50KSIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJncmFkaWVudCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CjxzdG9wIG9mZnNldD0iMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiMzYjgyZjY7c3RvcC1vcGFjaXR5OjEiIC8+CjxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6IzEwYjk4MTtzdG9wLW9wYWNpdHk6MSIgLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8dGV4dCB4PSI1MCIgeT0iNTUiIGZvbnQtZmFtaWx5PSJJbnRlciIgZm9udC1zaXplPSIzMCIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkRLPC90ZXh0Pgo8L3N2Zz4=" alt="Profile">
+                        </div>
+                        <div class="profile-info">
+                            <h2>Dheeraj K</h2>
+                            <p class="profile-email"><i class="fas fa-envelope"></i> dheeraj@viswam.ac.in</p>
+                            <p class="profile-department"><i class="fas fa-graduation-cap"></i> CSE Department</p>
+                            <p class="profile-role"><i class="fas fa-user-tie"></i> Admin</p>
+                            <div class="profile-badges-preview">
+                                <span class="badge-mini">🌟</span>
+                                <span class="badge-mini">🏆</span>
+                                <span class="badge-mini">🧠</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-stats">
+                        <div class="profile-stat">
+                            <div class="stat-number">52</div>
+                            <div class="stat-label">Problems Solved</div>
+                            <div class="stat-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 65%"></div>
+                                </div>
+                                <span>Goal: 80</span>
+                            </div>
+                        </div>
+                        <div class="profile-stat">
+                            <div class="stat-number">1580</div>
+                            <div class="stat-label">Total Points</div>
+                            <div class="stat-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 79%"></div>
+                                </div>
+                                <span>Goal: 2000</span>
+                            </div>
+                        </div>
+                        <div class="profile-stat">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Badges Earned</div>
+                            <div class="stat-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 50%"></div>
+                                </div>
+                                <span>6 Available</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-achievements">
+                        <h3><i class="fas fa-trophy"></i> Achievements</h3>
+                        <div class="badges-showcase">
+                            <div class="badge-card earned">
+                                <div class="badge-icon">🌟</div>
+                                <div class="badge-info">
+                                    <h4>Beginner</h4>
+                                    <p>Solved your first problem</p>
+                                </div>
+                                <div class="badge-status">Earned</div>
+                            </div>
+                            <div class="badge-card earned">
+                                <div class="badge-icon">🏆</div>
+                                <div class="badge-info">
+                                    <h4>Problem Solver</h4>
+                                    <p>Solved 25 problems</p>
+                                </div>
+                                <div class="badge-status">Earned</div>
+                            </div>
+                            <div class="badge-card earned">
+                                <div class="badge-icon">🧠</div>
+                                <div class="badge-info">
+                                    <h4>Quiz Master</h4>
+                                    <p>Score 90%+ in quiz</p>
+                                </div>
+                                <div class="badge-status">Earned</div>
+                            </div>
+                            <div class="badge-card">
+                                <div class="badge-icon">🏅</div>
+                                <div class="badge-info">
+                                    <h4>Problem Solver Pro</h4>
+                                    <p>Solve 50 problems</p>
+                                </div>
+                                <div class="badge-status">2 more needed</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Admin Panel -->
+            <section id="admin" class="content-section">
+                <div class="section-header">
+                    <div class="header-content">
+                        <h1><i class="fas fa-cog"></i> Admin Panel</h1>
+                        <p>Manage platform content and monitor activity</p>
+                    </div>
+                </div>
+                
+                <div class="admin-grid">
+                    <div class="admin-card" onclick="addNewProblem()">
+                        <div class="admin-icon problems">
+                            <i class="fas fa-plus-circle"></i>
+                        </div>
+                        <div class="admin-content">
+                            <h3>Add Problem</h3>
+                            <p>Create new coding challenges</p>
+                            <div class="admin-stats">156 problems total</div>
+                        </div>
+                    </div>
+                    
+                    <div class="admin-card" onclick="addNewJob()">
+                        <div class="admin-icon jobs">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="admin-content">
+                            <h3>Post Job</h3>
+                            <p>Add internship opportunities</p>
+                            <div class="admin-stats">23 active postings</div>
+                        </div>
+                    </div>
+                    
+                    <div class="admin-card" onclick="viewAnalytics()">
+                        <div class="admin-icon analytics">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="admin-content">
+                            <h3>Analytics</h3>
+                            <p>View platform statistics</p>
+                            <div class="admin-stats">789 total users</div>
+                        </div>
+                    </div>
+                    
+                    <div class="admin-card" onclick="moderateForum()">
+                        <div class="admin-icon moderation">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="admin-content">
+                            <h3>Moderate Forum</h3>
+                            <p>Manage discussions</p>
+                            <div class="admin-stats">12 pending reviews</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Problem Modal -->
+    <div id="problemModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="problemTitle">Problem Title</h2>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="problem-meta">
+                    <span class="difficulty-badge" id="problemDifficulty">Easy</span>
+                    <span class="category-badge" id="problemCategory">Arrays</span>
+                    <span class="points-badge" id="problemPoints">10 points</span>
+                </div>
+                <div class="problem-description" id="problemDescription">
+                    Problem description goes here...
+                </div>
+                
+                <div class="code-editor-container">
+                    <div class="editor-header">
+                        <select id="languageSelect" class="language-selector">
+                            <option value="cpp">C++</option>
+                            <option value="java">Java</option>
+                            <option value="python">Python</option>
+                        </select>
+                        <div class="editor-actions">
+                            <button class="btn-secondary" onclick="runCode()">
+                                <i class="fas fa-play"></i> Run Code
+                            </button>
+                            <button class="btn-primary" onclick="submitCode()">
+                                <i class="fas fa-check"></i> Submit
+                            </button>
+                        </div>
+                    </div>
+                    <textarea id="codeEditor" class="code-editor" placeholder="Write your code here..."></textarea>
+                </div>
+                
+                <div id="codeOutput" class="code-output hidden">
+                    <h4><i class="fas fa-terminal"></i> Output:</h4>
+                    <pre id="outputText"></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quiz Modal -->
+    <div id="quizModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="quizTitle">Quiz Title</h2>
+                <div class="quiz-timer" id="quizTimer">10:00</div>
+                <button class="modal-close" onclick="closeQuizModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="quizProgress"></div>
+                    </div>
+                    <span id="questionCounter">Question 1 of 5</span>
+                </div>
+                
+                <div class="question-container">
+                    <h3 id="questionText">Question text goes here?</h3>
+                    <div id="optionsContainer" class="options-container"></div>
+                </div>
+                
+                <div class="quiz-actions">
+                    <button id="prevQuestionBtn" class="btn-secondary" onclick="previousQuestion()" disabled>
+                        <i class="fas fa-arrow-left"></i> Previous
+                    </button>
+                    <button id="nextQuestionBtn" class="btn-primary" onclick="nextQuestion()">
+                        Next <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button id="finishQuizBtn" class="btn-success hidden" onclick="finishQuiz()">
+                        <i class="fas fa-flag-checkered"></i> Finish Quiz
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Add Modal -->
+    <div id="projectAddModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Add New Project</h2>
+                <button class="modal-close" onclick="closeProjectAddModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="projectAddForm" class="project-form">
+                    <div class="form-group">
+                        <label for="projectTitle">Project Title</label>
+                        <input type="text" id="projectTitle" required placeholder="Enter project title">
+                    </div>
+                    <div class="form-group">
+                        <label for="projectDescription">Description</label>
+                        <textarea id="projectDescription" required placeholder="Describe your project..."></textarea>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="projectTech">Technology Stack</label>
+                            <input type="text" id="projectTech" required placeholder="React, Node.js, MongoDB">
+                        </div>
+                        <div class="form-group">
+                            <label for="projectVisibility">Visibility</label>
+                            <select id="projectVisibility">
+                                <option value="public">Public</option>
+                                <option value="private">Private</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectTeam">Team Members</label>
+                        <input type="text" id="projectTeam" placeholder="Username1, Username2, Username3">
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn-secondary" onclick="closeProjectAddModal()">Cancel</button>
+                        <button type="submit" class="btn-primary">Create Project</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Review Modal -->
+    <div id="projectReviewModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="reviewProjectTitle">Project Reviews</h2>
+                <button class="modal-close" onclick="closeProjectReviewModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="reviewList" class="reviews-list"></div>
+                <form id="reviewAddForm" class="review-form">
+                    <div class="form-group">
+                        <label for="reviewText">Add Your Review</label>
+                        <textarea id="reviewText" placeholder="Share your thoughts about this project..." required></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Submit Review</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">
+        <div class="toast-content">
+            <i class="toast-icon"></i>
+            <span class="toast-message"></span>
+            <button class="toast-close" onclick="hideToast()">&times;</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
